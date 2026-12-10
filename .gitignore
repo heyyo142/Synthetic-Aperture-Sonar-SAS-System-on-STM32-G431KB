@@ -1,0 +1,25 @@
+# STM32 / CMake compile result
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code and system temp files
+.vscode/
+.DS_Store
+Thumbs.db
