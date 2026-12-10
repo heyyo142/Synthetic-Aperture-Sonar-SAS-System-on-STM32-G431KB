@@ -113,20 +113,20 @@ Adjust (slightly and slowly rotate) the potentialmeter until Vref is about 0.8V
 
 System Clock is 170 MHz, Timer output = System Clock/((PSC+1)*(ARR+1))
 
-##### Timer 1: 8kHz PWM for Stepper Motor
+#### Timer 1: 8kHz PWM for Stepper Motor
 
 * Prescaler(PSC): 16
 * Counter Period (ARR): 1249, 170 MHz/(17*1250) = 8 kHz
 * PWM Pulse: 1250/2 = 625
 
-##### Timer 2: 40kHz PWM as base for 38k-42k Chirp
+#### Timer 2: 40kHz PWM as base for 38k-42k Chirp
 
 * Prescaler(PSC): 0
 * Counter Period (ARR): 4249, 170 MHz/(4249+1) = 40 kHz
 * PWM Pulse: 4250/2 = 2125
 * In order to adjust the chirp frequency from 38 kHz-42 kHz, create a LUT and install DMA to transfer ARR value for every cycle. DMA direction is from memory to pheriphal, so that it won't occupy CPU to update the ARR value. Refer to the function `Generate_Chirp_LUT_TIMER2`
 
-##### Timer 3: 100kHz for sampling
+#### Timer 3: 100kHz for sampling
 
 * Prescaler(PSC): 0
 * Counter Period (ARR): 1699, 170 MHz/(1699+1) = 100 kHz
